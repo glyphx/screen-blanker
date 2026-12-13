@@ -1,0 +1,9 @@
+# Build output (rebuild with .\build.ps1)
+*.exe
+*.pdb
+
+# Personal settings and files the app writes at runtime
+ScreenBlanker.ini
+*.ini.tmp
+*.log
+ScreenBlanker-diag.txt
